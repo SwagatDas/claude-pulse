@@ -1,0 +1,13 @@
+# Compiled binaries
+ClaudeUsageBar
+ClaudeUsageBar.app/Contents/MacOS/ClaudeUsageBar
+
+# macOS cruft
+.DS_Store
+
+# Local Claude Code project settings
+.claude/
+
+# Editor swap files
+*.swp
+*.swo
